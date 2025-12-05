@@ -1,0 +1,80 @@
+/* Estilos básicos para o corpo da página */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #daeef8;
+    color: #333;
+}
+/* Estilo do cabeçalho/menu */
+header {
+    background-color: #01459d;
+    color: rgb(255, 255, 255);
+    padding: 15px 0;
+    text-align: center;
+
+}
+
+/* Estilo dos links de navegação */
+.menu a {
+    color: rgb(217, 249, 10);
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 0 5px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.menu a:hover {
+    background-color: #555;
+}
+
+/* Estilo das seções de conteúdo */
+.secao {
+    padding: 40px 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+/* Estilo do formulário de contato */
+#formContato label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#formContato input, #formContato textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+
+#formContato button {
+    background-color: #1d0169;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#formContato button:hover {
+    background-color: #555;
+}
+
+/* Estilo do rodapé */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1d0169;
+    color: white;
+    margin-top: 20px;
+}
